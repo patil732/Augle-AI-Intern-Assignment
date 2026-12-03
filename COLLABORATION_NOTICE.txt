@@ -1,0 +1,3 @@
+# Honesty Notice
+
+The source implementation and training evidence in this archive are shared between Priyanshu Patil and Dnyaneshwari Girase. Each submitter should declare the collaboration if the company requires individual submissions.

@@ -1,0 +1,34 @@
+# Augle AI Intern Assignment - pinned Python dependencies
+# Recommended environment: Python 3.11 or 3.12 (64-bit).
+# Install PyTorch/torchvision from the official selector if you need CUDA;
+# the versions below are the CPU-wheel baseline used by this project.
+
+# Core numerical / image processing
+numpy==2.3.5
+opencv-python==4.13.0.92
+Pillow==12.3.0
+
+# PyTorch custom model training
+torch==2.10.0
+torchvision==0.25.0
+tensorboard==2.20.0
+wandb==0.23.1
+
+# TensorBoard compatibility
+setuptools==80.9.0
+
+# Phase 1 - Playwright + Grounding DINO / SAM
+playwright==1.57.0
+transformers==4.57.3
+accelerate==1.12.0
+safetensors==0.7.0
+pycocotools==2.0.11
+
+# Phase 3 - RAG / embeddings / vector search / LLM tool calling
+sentence-transformers==5.1.2
+faiss-cpu==1.13.2
+anthropic==0.75.0
+
+# Utilities
+requests==2.32.5
+tqdm==4.67.1

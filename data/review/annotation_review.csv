@@ -1,0 +1,161 @@
+file_name,priority,annotation_count,categories,lowest_score,has_preview,reasons,preview_path
+img_0001.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0002.jpg,high,1,resistor,0.3183,True,1 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,data\annotation_previews\img_0002.jpg
+img_0003.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0004.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0005.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0006.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0007.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0009.jpg,high,2,"capacitor, resistor",0.3411,True,1 low-confidence box(es) below 0.35; 2 box(es) cover more than 70% of the image,data\annotation_previews\img_0009.jpg
+img_0011.jpg,high,2,"capacitor, resistor",0.3112,True,2 low-confidence box(es) below 0.35; 2 box(es) cover more than 70% of the image,data\annotation_previews\img_0011.jpg
+img_0012.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0013.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0014.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0015.jpg,high,2,"capacitor, resistor",0.3515,True,2 box(es) cover more than 70% of the image,data\annotation_previews\img_0015.jpg
+img_0016.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0017.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0018.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0021.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0022.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0026.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0028.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0029.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0030.jpg,high,4,"capacitor, connector, integrated circuit, resistor",0.3138,True,2 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,data\annotation_previews\img_0030.jpg
+img_0032.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0034.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0035.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0036.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0037.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0038.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0039.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0040.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0041.jpg,high,1,integrated circuit,0.5079,True,1 box(es) cover more than 70% of the image,data\annotation_previews\img_0041.jpg
+img_0042.jpg,high,3,"capacitor, integrated circuit, resistor",0.3319,True,1 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,data\annotation_previews\img_0042.jpg
+img_0043.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0045.jpg,high,7,"capacitor, connector, integrated circuit, resistor",0.309,True,3 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,data\annotation_previews\img_0045.jpg
+img_0047.jpg,high,1,integrated circuit,0.5302,True,1 box(es) cover more than 70% of the image,data\annotation_previews\img_0047.jpg
+img_0048.jpg,high,1,integrated circuit,0.352,True,1 box(es) cover more than 70% of the image,data\annotation_previews\img_0048.jpg
+img_0049.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0050.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0051.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0052.jpg,high,3,"capacitor, connector, resistor",0.3022,True,3 low-confidence box(es) below 0.35; 2 box(es) cover more than 70% of the image,data\annotation_previews\img_0052.jpg
+img_0053.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0055.jpg,high,2,"capacitor, integrated circuit",0.3111,True,1 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,data\annotation_previews\img_0055.jpg
+img_0057.jpg,high,3,"capacitor, connector, resistor",0.323,True,2 low-confidence box(es) below 0.35; 2 box(es) cover more than 70% of the image,data\annotation_previews\img_0057.jpg
+img_0058.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0062.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0063.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0067.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0068.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0070.jpg,high,1,capacitor,0.3751,True,1 box(es) cover more than 70% of the image,data\annotation_previews\img_0070.jpg
+img_0071.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0074.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0076.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0079.jpg,high,3,"capacitor, resistor",0.3039,True,2 low-confidence box(es) below 0.35; 2 box(es) cover more than 70% of the image,data\annotation_previews\img_0079.jpg
+img_0080.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0081.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0083.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0084.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0085.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0086.jpg,high,1,capacitor,0.3131,True,1 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,data\annotation_previews\img_0086.jpg
+img_0088.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0089.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0091.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0092.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0093.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0094.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0096.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0097.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0098.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0100.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0101.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0102.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0103.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0104.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0106.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0108.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0113.jpg,high,2,"capacitor, resistor",0.3126,False,2 low-confidence box(es) below 0.35; 2 box(es) cover more than 70% of the image,
+img_0115.jpg,high,3,"capacitor, resistor",0.3002,False,1 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,
+img_0117.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0118.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0119.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0120.jpg,high,2,"capacitor, resistor",0.3073,False,2 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,
+img_0121.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0122.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0124.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0125.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0126.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0128.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0134.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0135.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0136.jpg,high,1,resistor,0.3054,False,1 low-confidence box(es) below 0.35; 1 box(es) cover more than 70% of the image,
+img_0138.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0143.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0145.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0148.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0149.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0150.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0152.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0153.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0155.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0156.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0158.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0159.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0160.jpg,high,0,none,0.0,False,No automatic annotations; verify that the image actually contains a PCB/component,
+img_0008.jpg,medium,1,capacitor,0.3261,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0008.jpg
+img_0010.jpg,medium,1,capacitor,0.3014,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0010.jpg
+img_0019.jpg,medium,1,connector,0.3267,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0019.jpg
+img_0020.jpg,medium,3,"capacitor, resistor",0.3279,True,2 low-confidence box(es) below 0.35,data\annotation_previews\img_0020.jpg
+img_0023.jpg,medium,1,capacitor,0.3138,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0023.jpg
+img_0024.jpg,medium,3,"capacitor, connector",0.301,True,2 low-confidence box(es) below 0.35,data\annotation_previews\img_0024.jpg
+img_0025.jpg,medium,3,"capacitor, resistor",0.3007,True,3 low-confidence box(es) below 0.35,data\annotation_previews\img_0025.jpg
+img_0027.jpg,medium,1,capacitor,0.3009,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0027.jpg
+img_0044.jpg,medium,2,"capacitor, resistor",0.3366,True,2 low-confidence box(es) below 0.35,data\annotation_previews\img_0044.jpg
+img_0046.jpg,medium,1,resistor,0.3259,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0046.jpg
+img_0056.jpg,medium,2,"capacitor, resistor",0.3338,True,2 low-confidence box(es) below 0.35,data\annotation_previews\img_0056.jpg
+img_0059.jpg,medium,2,resistor,0.3151,True,2 low-confidence box(es) below 0.35,data\annotation_previews\img_0059.jpg
+img_0060.jpg,medium,1,connector,0.3287,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0060.jpg
+img_0064.jpg,medium,2,"capacitor, resistor",0.3445,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0064.jpg
+img_0066.jpg,medium,1,capacitor,0.3138,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0066.jpg
+img_0072.jpg,medium,2,"capacitor, resistor",0.3126,True,2 low-confidence box(es) below 0.35,data\annotation_previews\img_0072.jpg
+img_0073.jpg,medium,2,connector,0.3104,True,2 low-confidence box(es) below 0.35,data\annotation_previews\img_0073.jpg
+img_0075.jpg,medium,1,capacitor,0.3243,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0075.jpg
+img_0077.jpg,medium,1,resistor,0.3235,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0077.jpg
+img_0090.jpg,medium,1,capacitor,0.3165,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0090.jpg
+img_0095.jpg,medium,1,capacitor,0.3349,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0095.jpg
+img_0099.jpg,medium,2,"capacitor, resistor",0.3095,True,2 low-confidence box(es) below 0.35,data\annotation_previews\img_0099.jpg
+img_0105.jpg,medium,1,capacitor,0.3377,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0105.jpg
+img_0107.jpg,medium,1,resistor,0.3219,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0107.jpg
+img_0109.jpg,medium,3,"capacitor, connector, resistor",0.3135,True,1 low-confidence box(es) below 0.35,data\annotation_previews\img_0109.jpg
+img_0110.jpg,medium,2,"capacitor, connector",0.3117,False,1 low-confidence box(es) below 0.35,
+img_0112.jpg,medium,3,"capacitor, resistor",0.3266,False,2 low-confidence box(es) below 0.35,
+img_0114.jpg,medium,1,capacitor,0.3467,False,1 low-confidence box(es) below 0.35,
+img_0116.jpg,medium,1,resistor,0.3225,False,1 low-confidence box(es) below 0.35,
+img_0127.jpg,medium,2,"capacitor, resistor",0.3296,False,2 low-confidence box(es) below 0.35,
+img_0130.jpg,medium,3,"capacitor, connector, resistor",0.3229,False,3 low-confidence box(es) below 0.35,
+img_0131.jpg,medium,3,"capacitor, connector, resistor",0.3006,False,2 low-confidence box(es) below 0.35,
+img_0132.jpg,medium,2,"capacitor, resistor",0.3354,False,1 low-confidence box(es) below 0.35,
+img_0133.jpg,medium,2,"capacitor, resistor",0.3445,False,1 low-confidence box(es) below 0.35,
+img_0137.jpg,medium,1,resistor,0.3245,False,1 low-confidence box(es) below 0.35,
+img_0139.jpg,medium,1,capacitor,0.3116,False,1 low-confidence box(es) below 0.35,
+img_0141.jpg,medium,1,capacitor,0.3278,False,1 low-confidence box(es) below 0.35,
+img_0142.jpg,medium,2,capacitor,0.3109,False,1 low-confidence box(es) below 0.35,
+img_0144.jpg,medium,1,capacitor,0.3156,False,1 low-confidence box(es) below 0.35,
+img_0146.jpg,medium,2,"capacitor, resistor",0.3143,False,1 low-confidence box(es) below 0.35,
+img_0147.jpg,medium,2,"capacitor, resistor",0.3456,False,1 low-confidence box(es) below 0.35,
+img_0151.jpg,medium,1,resistor,0.3345,False,1 low-confidence box(es) below 0.35,
+img_0154.jpg,medium,2,"capacitor, resistor",0.3164,False,2 low-confidence box(es) below 0.35,
+img_0157.jpg,medium,1,capacitor,0.33,False,1 low-confidence box(es) below 0.35,
+img_0031.jpg,low,1,resistor,0.3676,True,Review box/category quality,data\annotation_previews\img_0031.jpg
+img_0033.jpg,low,1,capacitor,0.3728,True,Review box/category quality,data\annotation_previews\img_0033.jpg
+img_0054.jpg,low,1,capacitor,0.3605,True,Review box/category quality,data\annotation_previews\img_0054.jpg
+img_0061.jpg,low,2,"capacitor, connector",0.3567,True,Review box/category quality,data\annotation_previews\img_0061.jpg
+img_0065.jpg,low,1,integrated circuit,0.4176,True,Review box/category quality,data\annotation_previews\img_0065.jpg
+img_0069.jpg,low,2,"capacitor, integrated circuit",0.3519,True,Review box/category quality,data\annotation_previews\img_0069.jpg
+img_0078.jpg,low,1,capacitor,0.3917,True,Review box/category quality,data\annotation_previews\img_0078.jpg
+img_0082.jpg,low,1,capacitor,0.4155,True,Review box/category quality,data\annotation_previews\img_0082.jpg
+img_0087.jpg,low,1,resistor,0.3545,True,Review box/category quality,data\annotation_previews\img_0087.jpg
+img_0111.jpg,low,2,"capacitor, resistor",0.3771,False,Review box/category quality,
+img_0123.jpg,low,1,resistor,0.3619,False,Review box/category quality,
+img_0129.jpg,low,1,capacitor,0.3639,False,Review box/category quality,
+img_0140.jpg,low,1,resistor,0.3881,False,Review box/category quality,

@@ -1,0 +1,28 @@
+
+==============================================================================
+Q: Is my dataset class-imbalanced? Which classes are under-represented?
+retrieved: [('coco:class:resistor', 0.145), ('coco:class:capacitor', 0.119), ('coco:class:integrated circuit', 0.116), ('coco:class:connector', 0.088)]
+TOOL CALL -> class_balance({})
+  result: {"counts": {"integrated circuit": 9, "capacitor": 66, "resistor": 44, "connector": 15}, "shares_pct": {"integrated circuit": 6.72, "capacitor": 49.25, "resistor": 32.84, "connector": 11.19}, "imbalance_ratio_max_over_min": 7.33, "has_empty_class": false, "normalized_entropy": 0.823, "flag_imbalanced": true, "imbalance_threshold": 5.0, "minority_classes": ["integrated circuit", "connector"]}
+A: (heuristic back-end - no LLM) Findings computed by tools:
+class_balance: {"counts": {"integrated circuit": 9, "capacitor": 66, "resistor": 44, "connector": 15}, "shares_pct": {"integrated circuit": 6.72, "capacitor": 49.25, "resistor": 32.84, "connector": 11.19}, "imbalance_ratio_max_over_min": 7.33, "has_empty_class": false, "normalized_entropy": 0.823, "flag_imbalanced": true, "imbalance_threshold": 5.0, "minority_classes": ["integrated circuit", "connector"]}
+Grounded in retrieved chunks: ['coco:class:resistor', 'coco:class:capacitor', 'coco:class:integrated circuit', 'coco:class:connector']
+==============================================================================
+Q: Are there suspiciously small bounding boxes that could be annotation noise? Show the worst ones.
+retrieved: [('metrics:epochs:26-30', 0.095), ('metrics:epochs:36-40', 0.081), ('metrics:epochs:21-25', 0.08), ('metrics:epochs:31-35', 0.072)]
+TOOL CALL -> find_small_boxes({})
+  result: {"criteria": {"max_area_ratio": 0.0005, "min_side_px": 8.0, "category": "all"}, "examined": 134, "flagged": 0, "flagged_pct": 0.0, "flagged_by_category": {}, "smallest_examples": []}
+TOOL CALL -> bbox_area_stats({})
+  result: {"category": "all", "count": 134, "area_px": {"min": 19030.8, "p5": 48060.16212, "median": 893830.8002, "mean": 1093803.3, "p95": 2967635.28169, "max": 6401248.1}, "area_ratio_of_image": {"min": 0.00847, "median": 0.34292, "max": 0.98358}}
+A: (heuristic back-end - no LLM) Findings computed by tools:
+find_small_boxes: {"criteria": {"max_area_ratio": 0.0005, "min_side_px": 8.0, "category": "all"}, "examined": 134, "flagged": 0, "flagged_pct": 0.0, "flagged_by_category": {}, "smallest_examples": []}
+bbox_area_stats: {"category": "all", "count": 134, "area_px": {"min": 19030.8, "p5": 48060.16212, "median": 893830.8002, "mean": 1093803.3, "p95": 2967635.28169, "max": 6401248.1}, "area_ratio_of_image": {"min": 0.00847, "median": 0.34292, "max": 0.98358}}
+Grounded in retrieved chunks: ['metrics:epochs:26-30', 'metrics:epochs:36-40', 'metrics:epochs:21-25', 'metrics:epochs:31-35']
+==============================================================================
+Q: Did training overfit, and which epoch should I trust?
+retrieved: [('metrics:summary', 0.095), ('metrics:epochs:41-45', 0.093), ('metrics:epochs:36-40', 0.091), ('metrics:epochs:1-5', 0.083)]
+TOOL CALL -> training_metrics_summary({})
+  result: {"epochs_logged": 47, "best_epoch": 37, "best_val_loss": 5.563, "best_val_mAP50": 0.1303, "final_train_loss": 3.491, "final_val_loss": 5.6595, "final_generalisation_gap": 2.1685, "overfitting_suspected": true, "val_loss_last5": [5.9049, 6.1107, 5.887, 5.8219, 5.6595], "val_loss_trend_last5": "decreasing", "max_mAP50": 0.1303}
+A: (heuristic back-end - no LLM) Findings computed by tools:
+training_metrics_summary: {"epochs_logged": 47, "best_epoch": 37, "best_val_loss": 5.563, "best_val_mAP50": 0.1303, "final_train_loss": 3.491, "final_val_loss": 5.6595, "final_generalisation_gap": 2.1685, "overfitting_suspected": true, "val_loss_last5": [5.9049, 6.1107, 5.887, 5.8219, 5.6595], "val_loss_trend_last5": "decreasing", "max_mAP50": 0.1303}
+Grounded in retrieved chunks: ['metrics:summary', 'metrics:epochs:41-45', 'metrics:epochs:36-40', 'metrics:epochs:1-5']

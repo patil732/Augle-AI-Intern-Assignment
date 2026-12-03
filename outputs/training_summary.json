@@ -1,0 +1,10 @@
+{
+  "epochs_run": 47,
+  "best_epoch": 37,
+  "best_val_loss": 5.563009262084961,
+  "best_val_mAP50": 0.1302919826450754,
+  "early_stopped": true,
+  "params": 5453864,
+  "final_val_loss": 5.563009262084961,
+  "final_val_mAP50": 0.1302919826450754
+}
